@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+
+# Ignore temporary and raw data files
+giaodich_nuocngoai.csv
+output.csv
+historical_gdnn.csv
+cleaned_gdnn.csv
+banking_merged_data.csv
+news_sentiment_scored.csv
+
+# Ignore generated charts
+*.png
+*.jpg
+*.jpeg
